@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>农民影院电影_农村公益放映与乡村观影指南_流动电影队</title>
+<meta name="description" content="农民影院电影：面向乡村的露天公益放映、流动电影队与农村观影观影指南，为你梳理片目、放映场次、设备与观影体验。">
+<meta name="keywords" content="农民影院电影,农村公益电影放映,乡村观影,流动电影队">
+<meta name="author" content="农民影院电影">
+<meta property="og:title" content="农民影院电影_农村公益放映与乡村观影指南_流动电影队">
+<meta property="og:description" content="农民影院电影：面向乡村的露天公益放映、流动电影队与农村观影观影指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#155041;
+  --brand-light:#3f9e86;
+  --accent:#e2a13a;
+  --accent-soft:#fbe9c7;
+  --ink:#1c2421;
+  --ink-soft:#4a5753;
+  --line:#dfe6e3;
+  --bg:#f6f9f8;
+  --bg-alt:#eef4f2;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(21,80,65,.08);
+  --shadow-lg:0 14px 38px rgba(21,80,65,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,249,248,.92);
+  backdrop-filter blur:10px;
+  -webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-light),var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+  box-shadow:0 4px 12px rgba(21,80,65,.28);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:1.5px}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.94rem;font-weight:600;
+  color:var(--ink-soft);transition:.22s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--bg-alt);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(120% 130% at 85% 0%,rgba(226,161,58,.20),transparent 55%),
+    linear-gradient(160deg,#12503f 0%,#1f6f5c 52%,#2f8a71 100%);
+  color:#eaf5f1;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);
+  background-size:22px 22px;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  padding:4.4rem 0 4rem;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.35rem .95rem;border-radius:999px;font-size:.82rem;letter-spacing:.6px;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);
+  line-height:1.28;margin:1rem 0 .9rem;font-weight:800;
+  color:#fff;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p.lead{
+  font-size:clamp(1rem,1.6vw,1.1rem);color:#cfe6df;max-width:38em;margin:0 0 1.8rem;
+}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:11px;font-weight:700;font-size:.98rem;
+  border:0;cursor:pointer;transition:.22s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#3a2503;box-shadow:0 8px 20px rgba(226,161,58,.3)}
+.btn-primary:hover{background:#f0b455;transform:translateY(-2px);color:#3a2503}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);color:#fff}
+.hero-stats{
+  display:flex;gap:1.7rem;margin-top:2.2rem;flex-wrap:wrap;
+}
+.hero-stats div strong{display:block;font-size:1.7rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#a9cfc4}
+
+.hero-card{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.2rem;
+  backdrop-filter:blur(8px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.82rem;color:#d7ece5;margin-top:.7rem;line-height:1.6}
+
+/* ---------- Section basics ---------- */
+section{padding:4.2rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand);background:var(--bg-alt);padding:.25rem .8rem;border-radius:999px;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:.75rem 0 .6rem;font-weight:800;color:var(--ink);
+}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* ---------- Intro / features ---------- */
+#intro{background:var(--white);border-bottom:1px solid var(--line)}
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.feat{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.25s;
+}
+.feat:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand-light)}
+.feat .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#8a5c07;font-size:1.2rem;margin-bottom:.9rem;
+}
+.feat h3{font-size:1.06rem;margin:0 0 .5rem}
+.feat p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* ---------- Filter / program ---------- */
+#program{background:var(--bg-alt)}
+.toolbar{
+  display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{flex:1 1 260px;position:relative}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.4rem;border-radius:11px;
+  border:1px solid var(--line);background:var(--white);font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(63,158,134,.18)}
+.search-box::before{
+  content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  font-size:.9rem;opacity:.7;
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.5rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+.film-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.film{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.film:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-light)}
+.film-img{position:relative;overflow:hidden}
+.film-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:.5s}
+.film:hover .film-img img{transform:scale(1.06)}
+.film-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,80,63,.86);color:#fff;
+  font-size:.75rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.5px;
+}
+.film-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.film-body h3{font-size:1.03rem;margin:0 0 .45rem}
+.film-body p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1}
+.film-meta{font-size:.8rem;color:#7b8a85;margin-bottom:.9rem}
+.film-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);
+  border-radius:9px;padding:.42rem .78rem;font-size:.83rem;font-weight:600;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.28rem;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-dark);background:var(--white)}
+.act.liked{background:#fdecec;border-color:#f2b6b6;color:#b23a3a}
+.act.saved{background:var(--accent-soft);border-color:#eac583;color:#8a5c07}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.5rem 1rem;background:var(--white);border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* ---------- Route / schedule ---------- */
+#route{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.timeline{display:grid;gap:1rem;position:relative;padding-left:0}
+.tl-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.2rem;align-items:start;
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:.25s;
+}
+.tl-item:hover{border-color:var(--brand-light);box-shadow:var(--shadow);transform:translateX(4px)}
+.tl-date{font-weight:800;color:var(--brand-dark);font-size:.95rem}
+.tl-date small{display:block;font-weight:600;color:var(--ink-soft);font-size:.8rem;margin-top:.2rem}
+.tl-item h3{margin:0 0 .35rem;font-size:1.02rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- Story / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.split-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.split-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.split-text h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.7rem 0 1rem}
+.split-text p{color:var(--ink-soft);margin:0 0 1rem;font-size:.97rem}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-soft)}
+.checklist li::before{content:"✓";color:var(--brand);font-weight:800}
+
+/* ---------- Guide / FAQ ---------- */
+#guide{background:var(--bg-alt)}
+.faq-list{display:grid;gap:.8rem;max-width:60rem}
+.faq{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .sign{color:var(--brand);font-size:1.15rem;transition:.25s;flex:0 0 auto}
+.faq.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- CTA ---------- */
+#join{
+  background:linear-gradient(150deg,#155041,#1f6f5c 60%,#2f8a71);
+  color:#e9f5f1;
+}
+.join-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+#join h2{color:#fff;font-size:clamp(1.4rem,2.6vw,2rem);margin:.6rem 0 1rem}
+#join p{color:#c9e5dd;font-size:.97rem}
+.join-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:1.5rem}
+.join-card h3{margin:0 0 .9rem;font-size:1.05rem;color:#fff}
+.join-form{display:grid;gap:.75rem}
+.join-form input{
+  padding:.7rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.94rem;
+}
+.join-form input::placeholder{color:#a9cfc4}
+.join-form input:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.2)}
+.form-msg{font-size:.85rem;color:var(--accent-soft);min-height:1.2rem}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0f3a2f;color:#a9c8be;padding:3rem 0 2rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+.site-footer a{color:#bfd9d1}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#8fb0a6;
+}
+
+/* ---------- Floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);
+  background:#12402f;color:#eaf5f1;padding:.7rem 1.3rem;border-radius:11px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.2rem 0}
+  .hero-card{max-width:520px}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .split-img{order:-1}
+  .join-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:3rem 0}
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .hero-stats{gap:1.2rem}
+  .hero-stats div strong{font-size:1.4rem}
+  .tl-item{grid-template-columns:1fr;gap:.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{gap:.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="农民影院电影首页">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      <span>农民影院电影<small>NAONGMIN CINEMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="active">品牌主张</a>
+      <a href="#program">放映片目</a>
+      <a href="#route">放映路线</a>
+      <a href="#story">光影故事</a>
+      <a href="#guide">观影指南</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">🎞 乡村公益放映 · 2026 冬季场</span>
+        <h1 id="heroTitle">把一块银幕，架到村口去——<em>农民影院电影</em></h1>
+        <p class="lead">农民影院电影是一支走村串乡的流动放映队，用二十余套便携胶片与数字放映设备，把故事片、农技纪录片和戏曲电影送到田埂与晒场之间。没有影院座椅，只有小板凳、手电和一阵真切的笑声，这就是农村公益电影放映最动人的样子。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#program">查看本季片目</a>
+          <a class="btn btn-ghost" href="#route">放映路线与场次</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,860</strong><span>累计放映场次</span></div>
+          <div><strong>74</strong><span>覆盖自然村</span></div>
+          <div><strong>26</strong><span>在册放映员</span></div>
+          <div><strong>92%</strong><span>村民回头观看率</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="农民影院电影放映队在村口搭建露天银幕，村民围坐观影" loading="lazy">
+        <figcaption>傍晚六点半，晒场上的银幕亮起来，孩子们先在幕布后面跑来跑去，等第一帧画面出现。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌主张</span>
+        <h2 id="introTitle">农民影院电影，做的是"能走到人跟前"的放映</h2>
+        <p>我们相信，电影不该只在城市商场的高层放映厅里被消费。农民影院电影把农村公益电影放映当作一件需要长期练习的手艺——架杆、调焦、校准声道、辨别风向，每一个环节都决定今晚的观影体验。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="feat">
+          <div class="ico" aria-hidden="true">🚚</div>
+          <h3>流动电影队与轻量设备</h3>
+          <p>一套完整放映箱不到六十公斤，两个人就能装车。我们优先选择低功耗投影与可折叠银幕，在电力不稳的村口也能靠发电机稳定工作三小时以上。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">🌾</div>
+          <h3>片目跟着农时走</h3>
+          <p>春播前后排轻喜剧，夏夜加戏曲片，秋收后放乡土题材，冬闲安排长片与农技纪录片。片目不是随手拼凑，而是按照乡亲们的作息来安排。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">🔊</div>
+          <h3>听得清的乡村观影</h3>
+          <p>户外放映最大的难题是声场。农民影院电影在山墙反射位做二次布点，用低音补偿把对白送到后排，让老人不用往前挤也能听清每一句台词。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>村民自己当放映人</h3>
+          <p>我们鼓励村子培养本地放映员，提供半年期跟队培训。放映结束后，设备留在村部，下一场由熟悉路况的本地人接棒，农民影院电影的理念才留得下来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAM -->
+  <section id="program" aria-labelledby="programTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">本季片目</span>
+        <h2 id="programTitle">2026 冬季农民影院电影片单</h2>
+        <p>以下片目由放映队与各村观影联络人共同投票产生。点击标签可以按类型筛选，也可以直接输入片名或题材关键词查找。每一部影片都经过放映前的现场试放与字幕校对。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="filmSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索片目</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名、题材或导演" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按类型筛选片目">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="故事片">故事片</button>
+          <button class="chip" data-cat="纪录片">纪录片</button>
+          <button class="chip" data-cat="戏曲">戏曲片</button>
+          <button class="chip" data-cat="家庭">家庭</button>
+        </div>
+      </div>
+
+      <div class="film-grid" id="filmGrid">
+
+        <article class="film" data-cat="故事片" data-key="麦浪 返乡 青年 农田">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=70" alt="影片《麦浪归途》中金色麦田与返乡青年背影的剧照" loading="lazy">
+            <span class="film-tag">故事片</span>
+          </div>
+          <div class="film-body">
+            <h3>麦浪归途</h3>
+            <p>一位在外打工多年的青年回到村里接过父辈的麦田，面对土地流转与亲情误解，用一季收割完成了自己的和解。节奏平缓，适合秋收后的夜晚放映。</p>
+            <div class="film-meta">102 分钟 · 乡土剧情 · 建议村部广场</div>
+            <div class="film-actions">
+              <button class="act like-btn" data-count="126">👍 <span>126</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="纪录片" data-key="农技 大棚 种植 纪录片">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=700&q=70" alt="农技纪录片《棚里有春》中菜农在大棚里查看育苗的纪实画面" loading="lazy">
+            <span class="film-tag">纪录片</span>
+          </div>
+          <div class="film-body">
+            <h3>棚里有春</h3>
+            <p>十二户菜农在一年里与大棚、天气和市场打交道。影片把育苗、嫁接、控温这些技术细节拍得干净利落，放映后常被安排农业站的技术员现场答疑。</p>
+            <div class="film-meta">78 分钟 · 农技纪实 · 建议搭配现场答疑</div>
+            <div class="film-actions">
+              <button class="act like-btn" data-count="94">👍 <span>94</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="戏曲" data-key="越剧 戏曲 村台 折子戏">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=700&q=70" alt="戏曲电影《台上有灯》中戏曲演员在乡村戏台演出的镜头" loading="lazy">
+            <span class="film-tag">戏曲片</span>
+          </div>
+          <div class="film-body">
+            <h3>台上有灯</h3>
+            <p>以县剧团下乡演出为主线，展现一段跨越三十年的师徒情。保留了完整唱段，声音经过棚录修复，即使在山墙外三十米也能听清板眼。</p>
+            <div class="film-meta">96 分钟 · 戏曲电影 · 建议配无线耳返</div>
+            <div class="film-actions">
+              <button class="act like-btn" data-count="152">👍 <span>152</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="家庭" data-key="家庭 儿童 暑期 村子">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="家庭题材影片《放学的河堤》里孩童沿河堤奔跑的场景" loading="lazy">
+            <span class="film-tag">家庭</span>
+          </div>
+          <div class="film-body">
+            <h3>放学的河堤</h3>
+            <p>暑假里，几个孩子守着一条河与一座老桥，学会了自己划船、修收音机，也学会面对离别。适合亲子共看，是我们儿童专场排片率最高的影片。</p>
+            <div class="film-meta">88 分钟 · 家庭成长 · 建议傍晚 18:30 开映</div>
+            <div class="film-actions">
+              <button class="act like-btn" data-count="87">👍 <span>87</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="故事片" data-key="老兵 铁路 公路 坚守">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="故事片《守轨人》中老铁路工守在乡间小站前的画面" loading="lazy">
+            <span class="film-tag">故事片</span>
+          </div>
+          <div class="film-body">
+            <h3>守轨人</h3>
+            <p>一位退休护路工四十年守着一小段乡村铁路，影片用四季串联起他与列车、与邻村人的交往。适合冬夜放映，长镜头里能看见雪落下来的样子。</p>
+            <div class="film-meta">110 分钟 · 现实题材 · 建议室内礼堂</div>
+            <div class="film-actions">
+              <button class="act like-btn" data-count="73">👍 <span>73</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="纪录片" data-key="手艺人 木工 工具 纪录片">
+          <div class="film-img">
+            <img src="https://images.unsplash.com/photo-1416339306562-f3d12fefd36f?auto=format&fit=crop&w=700&q=70" alt="纪录片《一把旧刻刀》中乡村木匠在窗边雕刻的场景" loading="lazy">
+            <span class="film-tag">纪录片</span>
+          </div>
+          <div class="film-body">
+            <h3>一把旧刻刀</h3>
+            <p>记录六位仍在乡间干活的木匠、篾匠与铁匠。影片不配解说，只用工作现场的声音和工具摩擦声构成叙事，放映时观众往往安静到只剩呼吸。</p>
+            <div class="film-meta">70 分钟 · 手艺纪实 · 建议搭配老匠人同场</div>
+            <div class="film-actions">
+              <button class="act like-btn" data-count="118">👍 <span>118</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyTip" style="display:none;margin-top:1.2rem">没有找到匹配的片目，换个关键词试试，或者清空搜索框查看全部影片。</p>
+    </div>
+  </section>
+
+  <!-- ROUTE -->
+  <section id="route" aria-labelledby="routeTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">放映路线</span>
+        <h2 id="routeTitle">这两周，农民影院电影要去的村子</h2>
+        <p>路线依照公示的村务日程安排，遇雨顺延或改为室内礼堂放映。现场不设售票，村民自带小板凳即可入场，也欢迎外村观众提前与联络人确认场次。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">12 月 5 日<small>周六 · 18:20</small></div>
+          <div>
+            <h3>南柳村晒场 ·《麦浪归途》</h3>
+            <p>开映前有十五分钟放映机讲解，村民可以近距离看一遍胶片如何穿片。场地在东侧晒场，雨天转村部礼堂。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 月 6 日<small>周日 · 18:00</small></div>
+          <div>
+            <h3>石桥屯文化广场 ·《棚里有春》</h3>
+            <p>联合乡镇农业技术站，映后留出二十分钟交流，围绕大棚越冬管理做现场问答。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 月 9 日<small>周三 · 19:00</small></div>
+          <div>
+            <h3>北台村老戏台下 ·《台上有灯》</h3>
+            <p>利用原戏台的木结构做天然反声，我们额外架一组补声箱，让后排观众也能听清唱段。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 月 12 日<small>周六 · 18:30</small></div>
+          <div>
+            <h3>河东小学操场 ·《放学的河堤》</h3>
+            <p>面向亲子观众的专场，开映前十分钟安排安全提示与熄灯提醒，散场时按班级分批带离。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 月 15 日<small>周二 · 18:40</small></div>
+          <div>
+            <h3>青瓦村委会院内 ·《一把旧刻刀》</h3>
+            <p>邀请了片中两位老匠人到场，放映结束后展示他们带来的工具与原木小件。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap split">
+      <div class="split-text">
+        <span class="kicker">光影故事</span>
+        <h2 id="storyTitle">一块银幕背后，是一套被反复打磨的现场方法</h2>
+        <p>农民影院电影最早从一辆二手三轮车开始。车斗里放着投影、银幕、音箱和一卷延长线，遇到没有插座的晒场，就靠备用发电机撑起整晚的电量。几年下来，我们把这些经验整理成一套可以交接、可以复制的流程，让任何一支基层放映队都能照着做。</p>
+        <p>从选点开始，我们会先看风向，幕布要顺着风撑开，否则一半画面会鼓起来；再看地面，避免低洼处积露，椅子摆成半圆能提高声音的一致性；最后确认退场通道，放映期间留一条不摆凳子的通道，遇到突发情况可以快速疏散。</p>
+        <ul class="checklist">
+          <li>放映前 90 分钟到位，完成调焦、亮度与声道校准</li>
+          <li>银幕中心高度控制在 2.4 米，后排视线不被遮挡</li>
+          <li>备用电源与外接音箱各一套，防止中途断电</li>
+          <li>散场后十分钟内完成收幕，交由村部保管</li>
+        </ul>
+      </div>
+      <figure class="split-img">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="放映员在夜间调试农民影院电影的投影设备与露天银幕" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观影指南</span>
+        <h2 id="guideTitle">第一次来看露天电影？这几个问题常被问到</h2>
+        <p>无论你是想来看一场农民影院电影的放映，还是打算在自家村子组织一次农村公益放映，下面这些经验或许能帮你少走些弯路。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">露天放映遇到下雨或者大风怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>放映前两小时我们会查看当地天气和风力预报。若微风则正常放映，超过四级风我们会收紧银幕四角并降低幕布高度；如果预报有雨，统一改为村部礼堂或小学教室放映，场地条件会在联络群里提前通知，不会让观众白跑一趟。</p></div>
+        </div>
+
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">放映时间是固定的吗，为什么常常排在傍晚？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>农民影院电影的放映时间跟着农时和日落走。夏季天黑晚，一般安排在 19:30 之后；冬季我们尽量前移到 18:00 左右，让老人和孩子看完还有时间回家吃饭。农忙期间的场次会缩短片长，选用 70 至 90 分钟的影片。</p></div>
+        </div>
+
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">农村观影需要买票吗，可以带孩子来吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不售票。农民影院电影是公益放映，观众自带小板凳或坐垫即可。亲子场会提前贴出适宜年龄提示，放映过程中请尽量让孩子坐在家长前排，避免在幕布前后跑动影响投影画面的稳定。</p></div>
+        </div>
+
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">想在自己村里申请一场放映，需要准备什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>需要一块不小于 6 米宽的平整场地、一个可用的电源接口，以及一位愿意做现场联络的村民。我们会派两名放映员提前勘查，确认幕布朝向和观众安全通道，再确定具体场次。设备、影片和放映员都由队里承担。</p></div>
+        </div>
+
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">放映结束后，设备怎么保管和下次使用？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收幕之后，投影和音箱会锁进村部提供的房间，银幕晾干再折叠入箱。完成两次跟队培训的本地放映员可申请长期代管，农民影院电影会定期上门做设备维护与片目更新，保证下一场随时能开。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap join-grid">
+      <div>
+        <span class="kicker" style="background:rgba(255,255,255,.16);color:#eaf5f1">加入我们</span>
+        <h2 id="joinTitle">把你的村子，写进下一季的放映路线</h2>
+        <p>我们需要会开车的放映员、会调试声音的技术志愿者，也需要愿意在村口吆喝一声的联络人。留下你的村子名称与联系方式，放映队会在五个工作日内回电，和你一起确认场地与片目。</p>
+        <p>如果你所在的村子已经有老放映机和外接音箱，也欢迎告诉我们，农民影院电影可以协助做设备检修与片源调配，让搁置多年的机器重新转起来。</p>
+      </div>
+      <div class="join-card">
+        <h3>申请放映 / 报名加入</h3>
+        <form class="join-form" id="joinForm" novalidate>
+          <label for="jName" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">姓名</label>
+          <input id="jName" type="text" placeholder="你的称呼" required>
+          <label for="jPlace" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">村庄名称</label>
+          <input id="jPlace" type="text" placeholder="村名 / 乡镇" required>
+          <label for="jPhone" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">联系电话</label>
+          <input id="jPhone" type="tel" placeholder="联系电话" required>
+          <button class="btn btn-primary" type="submit" style="justify-content:center">提交申请</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>农民影院电影</h4>
+        <p>一支扎根乡土的流动放映队。我们相信农村公益电影放映的价值不在银幕多大，而在有多少人愿意在晚饭后搬着凳子走过来。农民影院电影，愿意一直做那个负责把灯打亮的人。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#program">本季放映片目</a></li>
+          <li><a href="#route">放映路线与场次</a></li>
+          <li><a href="#story">现场放映方法</a></li>
+          <li><a href="#guide">观影常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>影片分类</h4>
+        <ul>
+          <li>乡土故事片放映</li>
+          <li>农技纪录片专场</li>
+          <li>乡村戏曲电影</li>
+          <li>亲子家庭观影夜</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 农民影院电影 · 乡村公益放映与流动电影队</span>
+      <span>本站内容用于展示农村观影文化与放映经验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "农民影院电影",
+  "url": "https://www.example.com/",
+  "description": "农民影院电影是一支面向乡村的流动放映队，从事农村公益电影放映、乡村观影活动组织与放映员培训。",
+  "areaServed": "中国乡村地区",
+  "foundingDate": "2018",
+  "sameAs": [],
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+      "@type": "Service",
+      "name": "农村公益电影放映",
+      "description": "为自然村提供露天电影放映服务，包含设备、片源与现场放映员。"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "农民影院电影",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* ---------- 片目筛选 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var films = Array.prototype.slice.call(document.querySelectorAll('.film'));
+  var searchInput = document.getElementById('filmSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    films.forEach(function(film){
+      var catOk = (currentCat === 'all') || film.dataset.cat === currentCat;
+      var hay = (film.dataset.key + ' ' + film.textContent).toLowerCase();
+      var qOk = !q || hay.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      film.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var debounceTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(applyFilter, 160);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      applyFilter();
+      if(!films.some(function(f){ return f.style.display !== 'none'; })){
+        toast('没有找到匹配的片目');
+      }
+    }
+  });
+
+  /* ---------- 点赞 + 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      span.textContent = n;
+      toast(liked ? '已为这部影片点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入你的收藏片单' : '已从收藏片单移除');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      if(open){
+        item.classList.remove('open');
+        a.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 申请表单 ---------- */
+  var joinForm = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('jName').value.trim();
+    var place = document.getElementById('jPlace').value.trim();
+    var phone = document.getElementById('jPhone').value.trim();
+    if(!name || !place || !phone){
+      formMsg.textContent = '请把称呼、村名和联系电话填写完整。';
+      return;
+    }
+    if(!/^[0-9+\-\s]{6,20}$/.test(phone)){
+      formMsg.textContent = '联系电话格式似乎不太对，请再确认一下。';
+      return;
+    }
+    formMsg.textContent = '已收到 ' + name + ' 的申请，放映队会尽快联系 ' + place + '。';
+    joinForm.reset();
+    toast('申请已提交，感谢你加入农民影院电影');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
